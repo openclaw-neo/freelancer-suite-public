@@ -1,0 +1,106 @@
+{
+  "name": "Freelancer Automation Suite",
+  "version": "1.0.0",
+  "description": "10 essential OpenClaw skills to automate freelancer workflows",
+  "author": "OpenClaw Co",
+  "license": "MIT",
+  "price": "24.99",
+  "currency": "USD",
+  "skills": [
+    {
+      "slug": "scope-creep-guard",
+      "path": "skills/scope-creep-guard",
+      "name": "Scope Creep Guard",
+      "description": "Classifies client requests as in-scope or out-of-scope and auto-responds with estimates",
+      "version": "1.0.0",
+      "trigger": "email.received"
+    },
+    {
+      "slug": "invoice-chaser",
+      "path": "skills/invoice-chaser",
+      "name": "Intelligent Invoice Chaser",
+      "description": "Automated payment reminders with escalating tone based on invoice age",
+      "version": "1.0.0",
+      "trigger": "cron (daily 9am PT)"
+    },
+    {
+      "slug": "client-onboarding",
+      "path": "skills/client-onboarding",
+      "name": "Client Onboarding Suite",
+      "description": "Welcome emails, project creation, questionnaire, and kickoff scheduling",
+      "version": "1.0.0",
+      "trigger": "contract.signed"
+    },
+    {
+      "slug": "review-solicitor",
+      "path": "skills/review-solicitor",
+      "name": "Review Solicitation Engine",
+      "description": "Automated review requests with tracking and follow-up",
+      "version": "1.0.0",
+      "trigger": "project.completed"
+    },
+    {
+      "slug": "auto-proposal-generator",
+      "path": "skills/auto-proposal-generator",
+      "name": "Auto-Proposal Generator",
+      "description": "Generates customized PDF proposals from form inputs",
+      "version": "1.0.0",
+      "trigger": "form.submitted"
+    },
+    {
+      "slug": "time-tracker-reminder",
+      "path": "skills/time-tracker-reminder",
+      "name": "Time Tracker Reminder",
+      "description": "Daily Telegram prompt to log work, stored in Google Sheets",
+      "version": "1.0.0",
+      "trigger": "cron (daily 6pm PT)"
+    },
+    {
+      "slug": "portfolio-auto-updater",
+      "path": "skills/portfolio-auto-updater",
+      "name": "Portfolio Auto-Updater",
+      "description": "Creates case studies and updates portfolio site/social upon project completion",
+      "version": "1.0.0",
+      "trigger": "project.completed"
+    },
+    {
+      "slug": "content-repurposing",
+      "path": "skills/content-repurposing",
+      "name": "Content Repurposing Factory",
+      "description": "Generates 10 social posts from blog RSS and schedules over 2 weeks",
+      "version": "1.0.0",
+      "trigger": "rss.updated"
+    },
+    {
+      "slug": "client-check-in-automator",
+      "path": "skills/client-check-in-automator",
+      "name": "Client Check-In Automator",
+      "description": "Quarterly emails to past clients not contacted in 90 days",
+      "version": "1.0.0",
+      "trigger": "cron (quarterly)"
+    },
+    {
+      "slug": "invoice-payment-logger",
+      "path": "skills/invoice-payment-logger",
+      "name": "Invoice Payment Logger",
+      "description": "Logs Stripe payments to Google Sheets automatically",
+      "version": "1.0.0",
+      "trigger": "stripe.webhook"
+    }
+  ],
+  "sharedDependencies": {
+    "bins": ["node>=18", "npm", "git"],
+    "env": [],
+    "install": []
+  },
+  "requiredEnv": [
+    "OPENCLAW_WORKDIR",
+    "GOOGLE_SHEETS_CREDENTIALS",
+    "GMAIL_CREDENTIALS",
+    "STRIPE_SECRET_KEY",
+    "NOTION_TOKEN (optional)",
+    "TRELLO_API_KEY (optional)",
+    "ASANA_PERSONAL_TOKEN (optional)",
+    "CALENDLY_API_KEY (optional)"
+  ]
+}
